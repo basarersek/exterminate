@@ -85,3 +85,9 @@ Default file: `config/exterminate.config.json`
 - `grantCurrentUserFullControl`
 - `useRobocopyMirrorFallback`
 - `useWslFallbackIfAvailable`
+
+## Support
+
+<p align="center">
+  <a href="https://buymeacoffee.com/basarersek"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/basarersek/basarersek/main/assets/coffee_still.webp"><source type="image/avif" srcset="https://raw.githubusercontent.com/basarersek/basarersek/main/assets/coffee.avif"><img src="https://raw.githubusercontent.com/basarersek/basarersek/main/assets/coffee_still.webp" width="640" alt="Buy me a coffee. If my work helps you, you can support it at buymeacoffee.com/basarersek."></picture></a>
+</p>
